@@ -1,0 +1,17 @@
+:root {
+    --color-primary: rgba(0, 0, 110);
+    --color-secondary: rgba(227, 139, 78);
+    --color-tertiary: rgba(138, 164, 168);
+    --color-dark: rgba(43, 43, 43);
+    --color-light: rgba(252, 251, 247);
+
+
+    --color-danse: rgba(227, 139, 78);
+    --color-forme: rgba(124, 181, 151);
+    --color-theatre: rgba(248, 224, 142);
+    --color-arts: rgba(232, 155, 191);
+    --color-langues: rgba(139, 111, 175);
+    --color-sports: rgba(74, 125, 181);
+    --color-martiaux: rgba(244, 197, 66);
+
+}

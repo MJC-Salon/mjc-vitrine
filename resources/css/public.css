@@ -1,0 +1,26 @@
+html {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: var(--color-light);
+    font-family: "Lato", sans-serif;
+    overflow-x: hidden;
+}
+
+html.mjc-lock,
+html.mjc-lock body {
+    overflow: hidden;
+}
+
+.title {
+    font-family: cabin;
+    font-size: 32px;
+}
+
+.title.title-section {
+    text-align: center;
+    color: var(--color-secondary);
+    margin-bottom: 1rem;
+}
+
