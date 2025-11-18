@@ -4,7 +4,7 @@
             <article class="mjc-carousel__card" role="listitem" style="background-color: {{ $category->color }}">
                 <div class="mjc-carousel__card-header">
                     <img
-                        src="{{ asset($category->img) }}"
+                        src="{{ asset("storage/" . $category->img) }}"
                         alt="Illustration de la catégorie {{ $category->title ?? 'activités' }}">
                 </div>
                 <div class="mjc-carousel__card-body">

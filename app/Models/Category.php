@@ -6,6 +6,9 @@ use Illuminate\Database\Eloquent\Model;
 
 class Category extends Model
 {
+    
+
+
     protected $fillable = [
         "title",
         "slug",
@@ -13,6 +16,8 @@ class Category extends Model
         "link",
         "color",
         "text_color",
-        'img'
+        'img',
     ];
+
+    
 }
