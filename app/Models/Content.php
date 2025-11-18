@@ -12,6 +12,7 @@ class Content extends Model
     use HasFactory;
 
     protected $fillable = [
+        "title",
         "content",
         "page_id",
     ];

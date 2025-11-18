@@ -13,8 +13,13 @@ class Page extends Model
 
     protected $fillable = ['title'];
 
-    public function content(): HasMany
+    public function contents(): HasMany
     {
         return $this->hasMany(Content::class);
+    }
+
+    public function content(): HasMany
+    {
+        return $this->contents();
     }
 }

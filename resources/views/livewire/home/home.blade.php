@@ -1,5 +1,5 @@
 <div>
-    <x-public-hero />
+    <x-public-hero :contents="$contents" />
 
     <x-carousel />
 

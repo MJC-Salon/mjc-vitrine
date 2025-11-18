@@ -23,6 +23,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             CategorySeeder::class, 
             PageSeeder::class,
+            ContentSeeder::class,
         ]);
     }
 }
