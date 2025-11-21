@@ -17,22 +17,19 @@
             </div>
 
             <div class="column2 column">
-                <h3>MJC Centre-ville</h3>
-                <div class="mb-4">
-                    
-                    <p>17 Boulevard Aristide Briand - 13300 Salon-de-Provence</p>
-                    <p><span>Tel : </span><a href="tel:+33490569680">04.90.56.96.80</a></p>
-                    <p><span>Email : </span><a href="mailto:contact@mjcsalon.fr">contact@mjcsalon.fr</a></p>
-                    <p><span>Horaires d'ouverture : </span>Du lundi au vendredi, de 8h30 à 12h00 et de 13h30 à 19h00</p>
-                </div>
-
-                <h3>MJC Canourgues</h3>
-                <div>
-                    <p>Centre commercial Cap Canourgues - 13300 Salon-de-Provence</p>
-                    <p><span>Tel : </span><a href="tel:+33490450457">04.90.45.04.57</a></p>
-                    <p><span>Email : </span><a href="mailto:noramjccanourgues@mjcsalon.fr">noramjccanourgues@mjcsalon.fr</a></p>
-                    <p><span>Horaires d'ouverture : </span>Du lundi au vendredi, de 9h00 à 12h00 et de 13h30 à 18h00</p>
-                </div>
+                @foreach ($informations as $info)
+                    <h3>{{$info->label}}</h3>
+                    <div class="mb-4">
+                        <p>{{$info->address}} - {{$info->cp}} {{$info->city}}</p>
+                        <p><span>Tel : </span>
+                            <a href="{{ 'tel:+33' . str_replace('.', '', Str::substr($info->tel, 1)) }}">
+                                {{$info->tel}}
+                            </a>
+                        </p>
+                        <p><span>Email : </span><a href="{{ 'mailto:' . $info->email }}">{{$info->email}}</a></p>
+                        <p><span>Horaires d'ouverture : </span>{{$info->hours}}</p>
+                    </div>
+                @endforeach
             </div>
 
             <div class="column3 column">

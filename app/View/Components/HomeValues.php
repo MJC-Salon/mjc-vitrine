@@ -8,12 +8,13 @@ use Illuminate\View\Component;
 
 class HomeValues extends Component
 {
+    public $contents;
     /**
      * Create a new component instance.
      */
-    public function __construct()
+    public function __construct($contents)
     {
-        //
+        $this->contents = $contents;
     }
 
     /**
@@ -21,6 +22,8 @@ class HomeValues extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.home-values');
+        return view('components.home-values', [
+            'contents' => $this->contents,
+        ]);
     }
 }

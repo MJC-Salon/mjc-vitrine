@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
             CategorySeeder::class, 
             PageSeeder::class,
             ContentSeeder::class,
+            InformationSeeder::class,
         ]);
     }
 }

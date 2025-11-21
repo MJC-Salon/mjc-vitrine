@@ -24,3 +24,51 @@ html.mjc-lock body {
     margin-bottom: 1rem;
 }
 
+.container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+
+/* CONTACT */
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    padding: 0 1rem;
+}
+
+.card {
+    background-color: var(--color-white);
+    border-radius: 6px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+}
+
+.card-header h3 {
+    color: var(--color-primary);
+    font-size: 22px;
+    margin-bottom: 0.5rem;
+}
+
+.card-body {
+    padding-left: 0.25rem;
+    color: var(--color-dark);
+}
+.card-body p {
+    margin-bottom: 0.25rem;
+}
+.card-body span {
+    font-weight: 600;
+}
+
+@media (max-width:700px) {
+    .contact {
+        grid-template-columns: 1fr ;
+    }
+    .card {
+        margin-bottom: 0.75rem;
+    }
+}
+

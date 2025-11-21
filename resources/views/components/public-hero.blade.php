@@ -3,7 +3,7 @@
         <div class="hero-title">
             <h1>MJC Salon-de-Provence</h1>
             {{-- <q>Couveuse d'Envie et de Talents depuis 1962.</q> --}}
-            <q>{{ $contents->where('title', '=', 'Citation Bannière')->first()->content }}</q>
+            <span id="blockquote">{!! $contents->find(1)->content !!}</span>
         </div>
 
         <div class="hero-ctas">

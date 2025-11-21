@@ -15,8 +15,25 @@ class ContentSeeder extends Seeder
     {
         Content::create([
             'title' => "Citation Bannière",
-            'content' => "Couveuse d'Envie et de Talents depuis 1962",
+            'content' => "<blockquote><p>Couveuse d'Envie et de Talents depuis 1962</p></blockquote>",
             'page_id' => 1,
+        ]);
+
+        Content::create([
+            'title' => "Nos valeurs",
+            'content' => "<ul><li>Éducation Populaire</li>
+                            <li>Inclusion & Solidarité</li>
+                            <li>Expérimentation Sociale</li>
+                            <li>Démocratie au Quotidien</li>
+                          </ul>",
+            'page_id' => 1,
+        ]);
+
+
+        Content::create([
+            'title' => "Test Content accueil",
+            'content' => "bla bla bla blabl",
+            'page_id' => 2,
         ]);
     }
 }

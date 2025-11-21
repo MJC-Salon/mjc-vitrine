@@ -1,0 +1,7 @@
+.title-section {
+    margin: 2.5rem 1rem;
+}
+
+.title-section .title {
+    color: var(--color-secondary);
+}

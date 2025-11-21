@@ -32,7 +32,7 @@ class PagesTable
             ->filters([
                 //
             ])
-            ->recordUrl(fn (Page $record): string => PageResource::getUrl('view', ['record' => $record]))
+            ->recordUrl(null)
             ->recordActions([])
             ->toolbarActions([]);
     }

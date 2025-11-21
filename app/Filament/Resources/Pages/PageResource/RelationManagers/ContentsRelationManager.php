@@ -2,9 +2,13 @@
 
 namespace App\Filament\Resources\Pages\PageResource\RelationManagers;
 
+use Filament\Actions\EditAction as ActionsEditAction;
+use Filament\Forms\Components\MarkdownEditor;
+use Filament\Forms\Components\TextInput;
 use Filament\Resources\RelationManagers\RelationManager;
 use Filament\Schemas\Schema;
 use Filament\Tables;
+use Filament\Tables\Actions\CreateAction;
 use Filament\Tables\Table;
 
 class ContentsRelationManager extends RelationManager
@@ -13,7 +17,16 @@ class ContentsRelationManager extends RelationManager
 
     public function form(Schema $schema): Schema
     {
-        return $schema;
+        return $schema
+            ->components([
+                TextInput::make('title')
+                    ->label('Title')
+                    ->required(),
+                MarkdownEditor::make('content')
+                    ->label('Content')
+                    ->required()
+                    ->columnSpanFull(),
+            ]);
     }
 
     public function table(Table $table): Table
@@ -34,8 +47,13 @@ class ContentsRelationManager extends RelationManager
                     ->dateTime()
                     ->sortable(),
             ])
-            ->headerActions([])
-            ->actions([])
+            ->headerActions([
+                /* CreateAction::make()
+                    ->label('Ajouter un contenu'), */
+            ])
+            ->recordActions([
+                ActionsEditAction::make(),
+            ])
             ->bulkActions([]);
     }
 }

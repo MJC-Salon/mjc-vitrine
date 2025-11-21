@@ -1,0 +1,49 @@
+form {
+    padding: 0 1rem;
+    margin-bottom: 2.5rem;
+}
+
+form .group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.25rem;
+}
+
+form .form-group input,
+form .form-group textarea {
+    background-color: white;
+    padding: 0.75rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+}
+
+form .form-group label {
+    color: var(--color-primary);
+    margin-left: 0.25rem;
+}
+
+form .form-group .erreur {
+    color: var(--color-danger);
+    font-size: 14px;
+    margin-left: 0.25rem;
+    font-weight: 600;
+    font-style: italic;
+}
+
+form .notification {
+    margin-top: 0.75rem;
+    color: var(--color-secondary);
+}
+
+
+@media (max-width: 650px) {
+    form .group {
+        display: block;
+    }
+}

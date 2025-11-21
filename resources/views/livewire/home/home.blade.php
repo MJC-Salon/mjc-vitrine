@@ -3,5 +3,5 @@
 
     <x-carousel />
 
-    <x-home-values />
+    <x-home-values :contents="$contents" />
 </div>
